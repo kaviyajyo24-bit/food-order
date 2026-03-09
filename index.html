@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="script.js">
+<title>FoodOrderly</title>
+
+
+</head>
+
+<body>
+
+<header>
+<h1>🍽️ FoodOrderly</h1>
+</header>
+
+<div class="navbar" id="navbar">
+<button onclick="showHome()">Home</button>
+<button onclick="showMenu()">Menu</button>
+<button onclick="showProfile()">Profile</button>
+</div>
+
+<!-- LOGIN -->
+
+<div class="container" id="loginPage">
+<h2>Login</h2>
+
+<input type="text" id="loginUser" placeholder="Username">
+<input type="password" id="loginPass" placeholder="Password">
+
+<button onclick="login()">Login</button>
+
+<div class="link" onclick="showSignup()">Don't have account? Sign Up</div>
+</div>
+
+<!-- SIGNUP -->
+
+<div class="container" id="signupPage" style="display:none;">
+<h2>Sign Up</h2>
+
+<input type="text" id="signupUser" placeholder="Username">
+<input type="password" id="signupPass" placeholder="Password">
+
+<button onclick="signup()">Register</button>
+
+<div class="link" onclick="showLogin()">Already have account? Login</div>
+</div>
+
+<!-- HOME PAGE -->
+
+<div class="container" id="homePage" style="display:none;">
+<h2>Welcome to FoodOrderly 🍔</h2>
+<p>Order your favorite food easily!</p>
+
+<button onclick="showMenu()">Go To Menu</button>
+
+</div>
+
+<!-- MENU -->
+
+<div class="menu-container" id="menuPage">
+
+<h2>Menu</h2>
+
+<div class="menu">
+
+<div class="food-item">
+<img src="https://th.bing.com/th/id/OIP.T03aJagv5g4JwoG0Di4gFwHaEb">
+<h3>Pizza</h3>
+<p>₹200</p>
+<button onclick="addToCart('Pizza',200)">Add</button>
+</div>
+
+<div class="food-item">
+<img src="https://th.bing.com/th/id/OIP.PS6-8FnGyfjDQcOG6DefywHaDs">
+<h3>Burger</h3>
+<p>₹120</p>
+<button onclick="addToCart('Burger',120)">Add</button>
+</div>
+
+<div class="food-item">
+<img src="https://www.thekitchenmagpie.com/wp-content/uploads/images/2023/03/creamychickenpestopastafeature.jpg">
+<h3>Pasta</h3>
+<p>₹150</p>
+<button onclick="addToCart('Pasta',150)">Add</button>
+</div>
+
+<div class="food-item">
+<img src="https://www.mashed.com/img/gallery/the-cold-drinks-in-summer-myth-you-should-stop-believing/l-intro-1661182507.jpg">
+<h3>Cold Drink</h3>
+<p>₹50</p>
+<button onclick="addToCart('Cold Drink',50)">Add</button>
+</div>
+
+</div>
+
+<div class="cart">
+
+<h3>🛒 Cart</h3>
+
+<div id="cartItems"></div>
+
+<h4>Total: ₹<span id="total">0</span></h4>
+
+<button onclick="placeOrder()">Place Order</button>
+
+</div>
+
+</div>
+
+<!-- PROFILE -->
+
+<div class="container" id="profilePage" style="display:none;">
+
+<h2>User Profile</h2>
+
+<p id="profileUser"></p>
+
+<button class="logout" onclick="logout()">Logout</button>
+
+</div>
+
+
+</body>
+</html>
